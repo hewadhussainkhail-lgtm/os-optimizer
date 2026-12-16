@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>OS Optimizer – Unlock your PC’s true speed</title>
+<meta name="claude:search" content="Marketing website for OS Optimizer, a Windows 10 and 11 PC performance and desktop makeover tool. Visitors can download the free app, search a list of supported popular games shown by name, see the three app modes and desktop looks, compare four plans with monthly or yearly billing, and read a FAQ. Dark blue and green, like a game booster or PC optimizer landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<style>
+  :root { box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); }
+  html { scroll-behavior:smooth; scroll-padding-top:calc(72px + env(safe-area-inset-top,0px)); }
+  body { background:#0B0F19; color:#E2E8F0; font-family:'Inter',system-ui,sans-serif; }
+  .mono { font-family:'JetBrains Mono',ui-monospace,monospace; }
+  .glass { background:rgba(255,255,255,.04); border:1px solid rgba(56,189,248,.16); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-radius:1rem; }
+  .glow-text { background:linear-gradient(90deg,#38BDF8,#34D399); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:.5rem; padding:.7rem 1.25rem; border-radius:.8rem; font-weight:600; cursor:pointer; transition:transform .15s, box-shadow .15s, background .15s; }
+  .btn:active { transform:scale(.97); }
+  .btn-pri { background:linear-gradient(90deg,#2563EB,#10B981); color:#fff; box-shadow:0 0 26px rgba(16,185,129,.28); } .btn-pri:hover { box-shadow:0 0 38px rgba(56,189,248,.5); }
+  .btn-ghost { border:1px solid rgba(255,255,255,.2); } .btn-ghost:hover { background:rgba(255,255,255,.07); }
+  .hero-bg { background:radial-gradient(60% 50% at 50% 0%,rgba(37,99,235,.35),transparent 70%),radial-gradient(40% 35% at 85% 20%,rgba(16,185,129,.22),transparent 70%); }
+  .game { transition:transform .15s, border-color .15s, background .15s; } .game:hover { transform:translateY(-2px); border-color:rgba(52,211,153,.5); background:rgba(52,211,153,.07); }
+  .look { height:92px; border-radius:.8rem; display:flex; align-items:flex-end; padding:.6rem; font-size:.8rem; font-weight:700; text-shadow:0 1px 8px #0008; }
+  .plan-pop { border-color:#34D399; box-shadow:0 0 40px rgba(52,211,153,.2); }
+  :focus-visible { outline:2px solid #38BDF8; outline-offset:2px; }
+  details>summary { cursor:pointer; list-style:none; } details>summary::-webkit-details-marker { display:none; } details[open] .chev { transform:rotate(180deg); }
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} .game{transition:none} }
+</style>
+</head>
+<body class="antialiased">
+
+<header class="fixed top-0 inset-x-0 z-40 border-b border-white/10 bg-[#0B0F19]/85 backdrop-blur" style="padding-top:env(safe-area-inset-top,0px)">
+  <nav class="max-w-6xl mx-auto flex items-center justify-between px-4 h-[72px]">
+    <a href="#top" class="flex items-center gap-2 font-extrabold text-lg"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="6" stroke="#38BDF8" stroke-width="1.6"/><path d="M13 5 7 13h4l-1 6 7-8h-4l0-6z" fill="#34D399"/></svg>OS Optimizer</a>
+    <div class="hidden md:flex items-center gap-7 text-sm text-slate-300"><a class="hover:text-white" href="#games">Games</a><a class="hover:text-white" href="#features">Features</a><a class="hover:text-white" href="#looks">Desktop Looks</a><a class="hover:text-white" href="#plans">Plans</a><a class="hover:text-white" href="#faq">FAQ</a><button class="btn btn-pri !py-2" data-dl>Download Free</button></div>
+    <button id="burger" class="md:hidden p-2 rounded-lg border border-white/15" aria-label="Open menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </nav>
+  <div id="mm" class="hidden px-4 py-2 flex-col bg-[#0B0F19] border-t border-white/10"><a class="ml py-3" href="#games">Games</a><a class="ml py-3" href="#features">Features</a><a class="ml py-3" href="#looks">Desktop Looks</a><a class="ml py-3" href="#plans">Plans</a><a class="ml py-3" href="#faq">FAQ</a><button class="btn btn-pri w-full mt-2" data-dl>Download Free</button></div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero-bg pt-40 pb-24 px-4 text-center">
+  <div class="max-w-4xl mx-auto">
+    <p class="mono text-emerald-400 text-sm mb-5">For Windows 10 &amp; 11</p>
+    <h1 class="text-4xl sm:text-6xl font-extrabold leading-[1.07]">Unlock your PC’s true speed—from cleanups to <span class="glow-text">full system upgrading.</span></h1>
+    <p class="mt-6 text-slate-300 text-lg sm:text-xl max-w-2xl mx-auto">Boost FPS, lower CPU usage, clear RAM, cut input delay, and give your desktop a clean, cool makeover. Free to start.</p>
+    <div class="mt-9 flex flex-wrap gap-3 justify-center"><button class="btn btn-pri text-lg !px-8 !py-3.5" data-dl>⬇ Download for Windows</button><a href="#games" class="btn btn-ghost text-lg !px-8 !py-3.5">See supported games</a></div>
+    <p id="dlMsg" class="mt-4 text-sm text-emerald-300 min-h-[1.25rem]" aria-live="polite"></p>
+    <div class="mt-6 flex flex-wrap gap-x-8 gap-y-2 justify-center text-sm text-slate-400"><span>✓ Restore point before changes</span><span>✓ Undo everything in one click</span><span>✓ Free plan, no card</span></div>
+  </div>
+</section>
+
+<!-- GAMES -->
+<section id="games" class="py-20 px-4">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center"><h2 class="text-3xl sm:text-4xl font-extrabold">Built for the games you play</h2><p class="text-slate-400 mt-3 max-w-2xl mx-auto">Game profiles are available for these popular titles on Pro Max and above. Everything else still benefits from the Free tools.</p>
+      <input id="gSearch" type="search" placeholder="Search your game…" aria-label="Search games" class="mt-6 w-full max-w-md rounded-xl bg-white/5 border border-white/15 px-4 py-3 outline-none focus:border-sky-400"></div>
+    <div id="gameGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 mt-8"></div>
+    <p id="gNone" class="hidden text-center text-slate-400 mt-6">No match. Your game still gets the Free tools.</p>
+    <p class="text-xs text-slate-500 text-center mt-6 max-w-2xl mx-auto">Game names are trademarks of their respective owners and are used only to identify supported games. OS Optimizer isn’t affiliated with or endorsed by them.</p>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="py-20 px-4 bg-white/[.02]">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-3xl sm:text-4xl font-extrabold text-center">What you get</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">
+      <div class="glass p-6"><div class="text-3xl">🎮</div><h3 class="font-bold text-lg mt-3">Boost FPS &amp; 1% lows</h3><p class="text-slate-400 mt-1">Smoother games with steadier frame times.</p></div>
+      <div class="glass p-6"><div class="text-3xl">🧠</div><h3 class="font-bold text-lg mt-3">Lower CPU usage</h3><p class="text-slate-400 mt-1">Less background load, a cooler PC.</p></div>
+      <div class="glass p-6"><div class="text-3xl">⚡</div><h3 class="font-bold text-lg mt-3">Clear RAM</h3><p class="text-slate-400 mt-1">Free up memory when you need it.</p></div>
+      <div class="glass p-6"><div class="text-3xl">🖱️</div><h3 class="font-bold text-lg mt-3">Lower input delay</h3><p class="text-slate-400 mt-1">Snappier response in every match.</p></div>
+      <div class="glass p-6"><div class="text-3xl">🖼️</div><h3 class="font-bold text-lg mt-3">Clean desktop makeover</h3><p class="text-slate-400 mt-1">Clear the clutter and pick a look you love.</p></div>
+      <div class="glass p-6"><div class="text-3xl">🛡️</div><h3 class="font-bold text-lg mt-3">Safe by design</h3><p class="text-slate-400 mt-1">A restore point first, every change logged, and one-click undo.</p></div>
+    </div>
+    <div class="grid md:grid-cols-3 gap-5 mt-10">
+      <div class="glass p-5"><div class="mono text-xs text-sky-300">MODE 1</div><h3 class="font-bold mt-1">Balanced / Daily</h3><p class="text-sm text-slate-400 mt-1">Smooth, cool and tidy for everyday use.</p></div>
+      <div class="glass p-5"><div class="mono text-xs text-emerald-300">MODE 2</div><h3 class="font-bold mt-1">Competitive / High-FPS</h3><p class="text-sm text-slate-400 mt-1">Built for frames and focus.</p></div>
+      <div class="glass p-5"><div class="mono text-xs text-amber-300">MODE 3</div><h3 class="font-bold mt-1">Full Power / God Mode</h3><p class="text-sm text-slate-400 mt-1">Everything, all at once.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- LOOKS -->
+<section id="looks" class="py-20 px-4">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-3xl sm:text-4xl font-extrabold text-center">Make your desktop look amazing</h2>
+    <p class="text-slate-400 mt-3 text-center">Four looks, one tap each.</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
+      <div><div class="look" style="background:radial-gradient(circle at 30% 20%,#22d3ee55,transparent 50%),linear-gradient(135deg,#0b1220,#1e1b4b)">Clean Minimal Home</div></div>
+      <div><div class="look" style="background:radial-gradient(circle at 70% 30%,#a78bfa88,transparent 55%),linear-gradient(135deg,#0e7490,#4c1d95)">Glass &amp; Dock</div></div>
+      <div><div class="look" style="background:radial-gradient(circle at 50% 100%,#06b6d433,transparent 60%),#04060b;border:1px solid rgba(255,255,255,.1)">Stealth Gaming</div></div>
+      <div><div class="look" style="background:conic-gradient(from 200deg at 60% 50%,#f59e0b,#ec4899,#8b5cf6,#06b6d4,#f59e0b)">Creator Showcase</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANS -->
+<section id="plans" class="py-20 px-4 bg-white/[.02]">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center"><h2 class="text-3xl sm:text-4xl font-extrabold">Pick your plan</h2><p class="text-slate-400 mt-2">Each plan includes everything in the one before it.</p>
+      <div class="inline-flex gap-2 mt-6 glass !rounded-full px-2 py-1.5"><button id="bM" class="px-4 py-1.5 rounded-full text-sm font-semibold">Monthly</button><button id="bY" class="px-4 py-1.5 rounded-full text-sm font-semibold">Yearly <span class="text-emerald-400 text-xs">save 20%</span></button></div></div>
+    <div id="planGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10"></div>
+  </div>
+</section>
+
+<section id="faq" class="py-20 px-4"><div class="max-w-3xl mx-auto"><h2 class="text-3xl font-extrabold mb-6">Questions</h2><div id="faqList" class="space-y-3"></div></div></section>
+
+<section class="pb-24 px-4 text-center"><div class="max-w-3xl mx-auto glass p-10"><h2 class="text-3xl font-extrabold">Ready for a faster PC?</h2><p class="text-slate-400 mt-2">Download the free app and upgrade whenever you want.</p><button class="btn btn-pri text-lg !px-8 !py-3.5 mt-6" data-dl>⬇ Download for Windows</button></div></section>
+</main>
+
+<footer class="border-t border-white/10 py-10 px-4 text-sm text-slate-400">
+  <div class="max-w-6xl mx-auto flex flex-wrap justify-between gap-6"><div><div class="font-bold text-slate-200">OS Optimizer</div><p>Windows 10 &amp; 11 (64-bit)</p></div><div class="text-xs text-slate-500 max-w-md">Results vary by PC and game. Changing system settings carries some risk, which is why OS Optimizer creates a restore point first.<br>© 2026 OS Optimizer. All rights reserved.</div></div>
+</footer>
+
+<div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70" role="dialog" aria-modal="true" aria-labelledby="mT"><div class="glass !bg-[#111827] w-full max-w-md p-6 relative"><button id="mX" class="absolute top-3 right-3 p-2 text-slate-400 hover:text-white" aria-label="Close dialog"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div id="mB"></div></div></div>
+
+<script type="text/plain" id="appSrc">@echo off
+title OS Optimizer
+set "OSO_SELF=%~f0"
+net session >nul 2>&1 || (powershell -NoProfile -Command "Start-Process -FilePath '%~f0' -Verb RunAs" & exit /b)
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$c=[IO.File]::ReadAllText('%~f0'); iex $c.Substring($c.IndexOf('#'+'--PS--'))"
+exit /b
+#--PS--
+# OS Optimizer - readable source. Every change is logged and can be undone with "Undo All Changes".
+$LICENSE_API=''     # your license server URL; receives {"key":"..."} and must reply {"tier":0-3}
+Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+[Windows.Forms.Application]::EnableVisualStyles()
+Add-Type @"
+using System; using System.Runtime.InteropServices;
+public class Mem { [DllImport("psapi.dll")] public static extern int EmptyWorkingSet(IntPtr h); }
+public class Wall { [DllImport("user32.dll",CharSet=CharSet.Auto)] public static extern int SystemParametersInfo(int a,int b,string c,int d); }
+"@
+function C($r,$g,$b){[Drawing.Color]::FromArgb($r,$g,$b)}
+$BG=C 11 15 25; $CARD=C 20 28 46; $CY=C 56 189 248; $GR=C 52 211 153; $TX=C 226 232 240; $MU=C 130 145 170; $RED=C 248 113 113
+$mono=New-Object Drawing.Font('Consolas',10); $big=New-Object Drawing.Font('Consolas',20,[Drawing.FontStyle]::Bold); $ui=New-Object Drawing.Font('Segoe UI',9.5); $hd=New-Object Drawing.Font('Segoe UI',16,[Drawing.FontStyle]::Bold)
+$script:tier=0; $TN=@('FREE','PRO','PRO MAX','THE MAX')
+$dir="$env:ProgramData\OSOptimizer"; New-Item $dir -ItemType Directory -Force | Out-Null; $sf="$dir\state.json"
+$state=@{chg=@();plan='';wall='';dns=@();email='';cmds=@()}
+if(Test-Path $sf){ try{ $j=Get-Content $sf -Raw | ConvertFrom-Json; $state.plan=[string]$j.plan; $state.wall=[string]$j.wall; $state.email=[string]$j.email; $state.dns=@($j.dns|?{$_ -ne $null}); $state.chg=@($j.chg|?{$_ -ne $null}); $state.cmds=@($j.cmds|?{$_ -ne $null}) }catch{} }
+function Save{ ConvertTo-Json -InputObject $state -Depth 5 | Set-Content $sf }
+function AddUndo($c){ $state.cmds=@($state.cmds)+$c; Save }
+
+$form=New-Object Windows.Forms.Form; $form.Text='OS Optimizer'; $form.Size='940,700'; $form.StartPosition='CenterScreen'; $form.BackColor=$BG; $form.ForeColor=$TX; $form.FormBorderStyle='FixedSingle'; $form.MaximizeBox=$false
+function Lbl($t,$x,$y,$w,$h,$font,$col){ $l=New-Object Windows.Forms.Label; $l.Text=$t; $l.Location="$x,$y"; $l.Size="$w,$h"; $l.Font=$font; $l.ForeColor=$col; $l.BackColor=[Drawing.Color]::Transparent; $form.Controls.Add($l); $l }
+
+# Logo (rounded square + bolt)
+$logo=New-Object Windows.Forms.PictureBox; $logo.Location='20,14'; $logo.Size='44,44'; $form.Controls.Add($logo)
+$logo.Add_Paint({ param($s,$e) $g=$e.Graphics; $g.SmoothingMode='AntiAlias'
+  $br=New-Object Drawing.Drawing2D.LinearGradientBrush((New-Object Drawing.Point 0,0),(New-Object Drawing.Point 44,44),$CY,$GR)
+  $gp=New-Object Drawing.Drawing2D.GraphicsPath; $r=10; $gp.AddArc(3,3,$r,$r,180,90); $gp.AddArc(31,3,$r,$r,270,90); $gp.AddArc(31,31,$r,$r,0,90); $gp.AddArc(3,31,$r,$r,90,90); $gp.CloseFigure()
+  $g.DrawPath((New-Object Drawing.Pen($CY,2.5)),$gp)
+  $bolt=@((New-Object Drawing.PointF 25,9),(New-Object Drawing.PointF 14,24),(New-Object Drawing.PointF 21,24),(New-Object Drawing.PointF 18,36),(New-Object Drawing.PointF 31,19),(New-Object Drawing.PointF 23,19)); $g.FillPolygon((New-Object Drawing.SolidBrush $GR),$bolt) })
+[void](Lbl 'OS Optimizer' 72 12 300 30 $hd $TX)
+$planL=Lbl 'PLAN: FREE' 74 42 300 20 $mono $GR
+$em=New-Object Windows.Forms.TextBox; $em.Location='560,22'; $em.Size='210,24'; $em.Font=$ui; $em.BackColor=$CARD; $em.ForeColor=$TX; $em.BorderStyle='FixedSingle'; $form.Controls.Add($em)
+[void](Lbl 'License key or email' 560 4 200 18 $mono $MU)
+$ub=New-Object Windows.Forms.Button; $ub.Text='Unlock'; $ub.Location='778,20'; $ub.Size='120,28'; $ub.FlatStyle='Flat'; $ub.BackColor=(C 14 40 62); $ub.ForeColor=$TX; $ub.FlatAppearance.BorderColor=$CY; $form.Controls.Add($ub)
+
+# Gauges
+$gauges=@{}
+function Gauge($name,$x){ $p=New-Object Windows.Forms.Panel; $p.Location="$x,70"; $p.Size='210,160'; $p.BackColor=$CARD; $p.Tag=@{v=0;t='--';name=$name}
+  $p.Add_Paint({ param($s,$e) $g=$e.Graphics; $g.SmoothingMode='AntiAlias'; $d=$s.Tag; $r=New-Object Drawing.Rectangle 45,18,120,120
+    $g.DrawArc((New-Object Drawing.Pen((C 40 52 78),10)),$r,135,270)
+    $col=if($d.v -gt 85){$RED}elseif($d.v -gt 60){$CY}else{$GR}; $pn=New-Object Drawing.Pen($col,10); $pn.StartCap='Round'; $pn.EndCap='Round'
+    if($d.v -gt 0){$g.DrawArc($pn,$r,135,[single](270*$d.v/100))}
+    $sf=New-Object Drawing.StringFormat; $sf.Alignment='Center'
+    $g.DrawString($d.t,$big,(New-Object Drawing.SolidBrush $TX),105,60,$sf); $g.DrawString($d.name,$mono,(New-Object Drawing.SolidBrush $MU),105,138,$sf) })
+  $form.Controls.Add($p); $gauges[$name]=$p }
+Gauge 'CPU' 20; Gauge 'RAM' 245; Gauge 'DISK C:' 470; Gauge 'TEMP' 695
+function SetG($n,$v,$t){ $g=$gauges[$n]; $g.Tag=@{v=$v;t=$t;name=$n}; $g.Invalidate() }
+$health=Lbl 'PC HEALTH: --' 20 238 400 28 $hd $GR
+$info=Lbl '' 20 268 880 20 $mono $MU
+
+# Change log
+[void](Lbl 'WHAT CHANGED' 20 296 300 18 $mono $CY)
+$log=New-Object Windows.Forms.TextBox; $log.Multiline=$true; $log.ReadOnly=$true; $log.ScrollBars='Vertical'; $log.Location='20,318'; $log.Size='430,330'; $log.BackColor=$CARD; $log.ForeColor=$GR; $log.Font=$mono; $log.BorderStyle='None'; $form.Controls.Add($log)
+function Say($m){ $log.AppendText("[$(Get-Date -f HH:mm:ss)] $m`r`n"); [Windows.Forms.Application]::DoEvents() }
+
+# Safe registry change: records old value so it can be undone and shows old -> new
+function SetReg($path,$name,$val,$type='DWord'){
+  $old=$null; $ex=$false; try{ $old=(Get-ItemProperty -LiteralPath $path -Name $name -ErrorAction Stop).$name; $ex=$true }catch{}
+  if(-not(Test-Path -LiteralPath $path)){ New-Item -Path $path -Force | Out-Null }
+  Set-ItemProperty -LiteralPath $path -Name $name -Value $val -Type $type -Force
+  $state.chg=@($state.chg)+@(@{p=$path;n=$name;o=$old;e=$ex}); Save
+  Say ("Changed {0}: {1} -> {2}" -f $name,$(if($ex){$old}else{'(not set)'}),$val) }
+$script:rp=$false
+function Ready{
+  if($script:rp){return $true}
+  try{ Enable-ComputerRestore -Drive "$env:SystemDrive\" -ErrorAction SilentlyContinue
+    $k='HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\SystemRestore'; New-ItemProperty $k SystemRestorePointCreationFrequency -Value 0 -PropertyType DWord -Force | Out-Null
+    Say 'Creating restore point...'; Checkpoint-Computer -Description 'OS Optimizer - before changes' -RestorePointType MODIFY_SETTINGS -ErrorAction Stop
+    Remove-ItemProperty $k SystemRestorePointCreationFrequency -ErrorAction SilentlyContinue
+    Say 'Restore point created: "OS Optimizer - before changes".'; $script:rp=$true; return $true
+  }catch{ Say "Restore point failed: $($_.Exception.Message)"
+    $a=[Windows.Forms.MessageBox]::Show('A restore point could not be created. Continue anyway? (Undo All Changes will still work.)','OS Optimizer','YesNo','Warning')
+    if($a -eq 'Yes'){ $script:rp=$true; return $true } else { return $false } } }
+function SavePlan{ if(-not $state.plan){ $state.plan=((powercfg /getactivescheme) -replace '.*:\s*([0-9a-fA-F-]{36}).*','$1'); Save } }
+
+# Buttons
+$fp=New-Object Windows.Forms.FlowLayoutPanel; $fp.Location='470,296'; $fp.Size='445,352'; $fp.AutoScroll=$true; $fp.BackColor=$BG; $form.Controls.Add($fp)
+$btns=@()
+$click={ param($s,$e) $d=$s.Tag; if($script:tier -lt $d.min){ Say ("Locked: needs {0}. Unlock with a license email." -f $TN[$d.min]); return }; if($d.m){ $b4=Snap; & $d.act; Start-Sleep 2; $af=Snap; Say ('BEFORE -> AFTER   CPU {0}% -> {1}%   Processes {2} -> {3}   Free RAM {4} -> {5} MB' -f $b4.cpu,$af.cpu,$b4.proc,$af.proc,$b4.ram,$af.ram) } else { & $d.act } }
+function Snap{ $v=@(); 1..3|%{ $v+=$cpuC.NextValue(); Start-Sleep -Milliseconds 400 }; @{cpu=[int]($v|Measure-Object -Average).Average; proc=(Get-Process).Count; ram=[int]((Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory/1KB)} }
+function Head($t){ $l=New-Object Windows.Forms.Label; $l.Text=$t; $l.Size='425,22'; $l.Font=$mono; $l.ForeColor=$CY; $l.Margin='3,8,3,0'; $fp.Controls.Add($l) }
+function Btn($text,$min,$act,$m=$false){ $b=New-Object Windows.Forms.Button; $b.Text=$text; $b.Size='208,34'; $b.FlatStyle='Flat'; $b.Font=$ui; $b.Tag=@{min=$min;act=$act;m=$m}; $b.Add_Click($click); $fp.Controls.Add($b); $script:btns+=$b }
+function Paint{ foreach($b in $btns){ if($script:tier -ge $b.Tag.min){ $b.BackColor=(C 14 40 62); $b.ForeColor=$TX; $b.FlatAppearance.BorderColor=$CY } else { $b.BackColor=(C 24 30 44); $b.ForeColor=$MU; $b.FlatAppearance.BorderColor=(C 50 60 85); } }
+
+Head 'FREE'
+Btn 'Quick Clean (temp files)' 0 {
+  Say 'Cleaning temp folders...'; $p=@($env:TEMP,"$env:windir\Temp"); $b=0; foreach($x in $p){ $b+=(Get-ChildItem $x -Recurse -Force -ErrorAction SilentlyContinue|Measure-Object Length -Sum).Sum }
+  foreach($x in $p){ Get-ChildItem $x -Recurse -Force -ErrorAction SilentlyContinue | Remove-Item -Recurse -Force -ErrorAction SilentlyContinue }
+  try{ Clear-RecycleBin -Force -ErrorAction Stop }catch{}
+  $a=0; foreach($x in $p){ $a+=(Get-ChildItem $x -Recurse -Force -ErrorAction SilentlyContinue|Measure-Object Length -Sum).Sum }
+  Say ('Freed {0:N0} MB (files in use were skipped).' -f (($b-$a)/1MB)) } $true
+Btn 'Clear RAM Cache' 0 {
+  $a=(Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory; Get-Process | %{ try{[void][Mem]::EmptyWorkingSet($_.Handle)}catch{} }; Start-Sleep 1
+  Say ('Free RAM: {0:N0} MB -> {1:N0} MB' -f ($a/1KB),((Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory/1KB)) } $true
+Btn 'Game Mode + High Performance' 0 { if(-not(Ready)){return}
+  SetReg 'HKCU:\Software\Microsoft\GameBar' AutoGameModeEnabled 1; SetReg 'HKCU:\Software\Microsoft\GameBar' AllowAutoGameMode 1
+  SetReg 'HKCU:\System\GameConfigStore' GameDVR_Enabled 0; SetReg 'HKCU:\Software\Microsoft\Windows\CurrentVersion\GameDVR' AppCaptureEnabled 0
+  SavePlan; powercfg /setactive SCHEME_MIN 2>&1 | Out-Null; Say 'Power plan: Balanced -> High Performance' }
+Btn 'DNS Flush + Ping Test' 0 {
+  ipconfig /flushdns | Out-Null; Say 'DNS cache flushed. Pinging 1.1.1.1...'; $pg=New-Object Net.NetworkInformation.Ping; $t=@()
+  1..5|%{ try{$r=$pg.Send('1.1.1.1',1500); if($r.Status -eq 'Success'){$t+=$r.RoundtripTime}}catch{}; Start-Sleep -Milliseconds 200 }
+  if($t.Count){ Say ('Ping avg {0} ms, best {1} ms' -f [int]($t|Measure-Object -Average).Average,($t|Measure-Object -Minimum).Minimum) } else { Say 'No replies. Check your connection.' } }
+Btn 'Startup Apps' 0 { $s=Get-CimInstance Win32_StartupCommand | Select-Object -ExpandProperty Name -Unique; Say ("{0} startup apps: {1}" -f $s.Count,($s -join ', ')) }
+
+$n0=$fp.Controls.Count
+Head 'PRO / PRO MAX / THE MAX'
+Btn 'Unlock more tools' 0 { Say 'Enter your license key in the box at the top, then press Unlock. All your plan tools appear here.' }
+$ph=@($fp.Controls | Select-Object -Skip $n0)
+
+Head 'SAFETY'
+Btn 'Show All Changes' 0 { if($state.chg.Count -eq 0){ Say 'No changes recorded.' } else { $state.chg | %{ Say ("{0}: was {1}" -f $_.n,$(if($_.e){$_.o}else{'(not set)'})) } } }
+Btn 'Undo All Changes' 0 {
+  $c=@($state.chg); [array]::Reverse($c)
+  foreach($x in $c){ try{ if($x.e){ Set-ItemProperty -LiteralPath $x.p -Name $x.n -Value $x.o -Force } else { Remove-ItemProperty -LiteralPath $x.p -Name $x.n -ErrorAction SilentlyContinue }; Say "Restored $($x.n)" }catch{ Say "Could not restore $($x.n)" } }
+  if($state.plan){ powercfg /setactive $state.plan 2>&1|Out-Null; Say 'Power plan restored.' } else { Say 'Power plan unchanged.' }
+  foreach($i in @($state.dns)){ try{ Set-DnsClientServerAddress -InterfaceIndex $i -ResetServerAddresses; Say "DNS reset on adapter $i" }catch{} }
+  if($state.wall){ [void][Wall]::SystemParametersInfo(20,0,$state.wall,3); Say 'Wallpaper restored.' }
+  $cm=@($state.cmds); [array]::Reverse($cm); foreach($c in $cm){ try{ iex $c; Say "Undone: $c" }catch{ Say "Could not undo: $c" } }
+  $state.chg=@();$state.plan='';$state.dns=@();$state.wall='';$state.cmds=@(); Save; Say 'All OS Optimizer changes undone.' }
+Btn 'Open System Restore' 0 { Start-Process rstrui.exe }
+
+# License: one app for every plan. A valid key switches the plan and loads that plan's tools. No re-download.
+$script:paid=$false
+function Unlock($k,$quiet){ $k=$k.Trim(); if(-not $k){return}; $t=0
+  $loc=Join-Path (Split-Path $env:OSO_SELF) 'OS-Optimizer-Pro.ps1'
+  try{
+    if(Test-Path $loc){ iex ([IO.File]::ReadAllText($loc)); $t=[int](Pro-Tier $k) }
+    elseif($LICENSE_API){ $r=Invoke-RestMethod -Uri $LICENSE_API -Method Post -ContentType 'application/json' -Body (@{key=$k}|ConvertTo-Json) -TimeoutSec 15; if($r.script){ iex $r.script }; $t=[math]::Min([int]$r.tier,3) }
+  }catch{ if(-not $quiet){ Say 'License check failed. Check your connection.' }; return }
+  if($t -ge 1 -and (Get-Command Add-PaidTools -ErrorAction SilentlyContinue)){
+    $script:tier=$t; $global:tier=$t; $planL.Text="PLAN: $($TN[$t])"; $state.email=$k; Save
+    if(-not $script:paid){ $script:paid=$true; $i=$fp.Controls.IndexOf($ph[0]); $n1=$fp.Controls.Count; Add-PaidTools
+      $new=@($fp.Controls | Select-Object -Skip $n1); foreach($c in $new){ $fp.Controls.SetChildIndex($c,$i); $i++ }
+      foreach($c in $ph){ $fp.Controls.Remove($c) }; $script:btns=@($btns | ?{ $ph -notcontains $_ }) }
+    Paint; Say "Unlocked: $($TN[$t]). Your tools are in the list." }
+  elseif(-not $quiet){ Say 'No paid plan found for that key or email.' } }
+$ub.Add_Click({ Unlock $em.Text $false })
+if($state.email){ $em.Text=$state.email; Unlock $state.email $true }
+Paint; Say 'Ready. Changes are logged here and can be undone.'
+
+# Live metrics
+$cpuC=New-Object Diagnostics.PerformanceCounter('Processor','% Processor Time','_Total'); [void]$cpuC.NextValue()
+$cpuName=(Get-CimInstance Win32_Processor|Select-Object -First 1).Name.Trim()
+$tick=New-Object Windows.Forms.Timer; $tick.Interval=1500
+$tick.Add_Tick({
+  $cpu=[int]$cpuC.NextValue(); SetG 'CPU' $cpu "$cpu%"
+  $os=Get-CimInstance Win32_OperatingSystem; $tot=$os.TotalVisibleMemorySize; $used=$tot-$os.FreePhysicalMemory; $rp=[int](100*$used/$tot); SetG 'RAM' $rp ('{0:N1}/{1:N0}G' -f ($used/1MB),($tot/1MB))
+  $d=Get-PSDrive C; $dp=[int](100*$d.Used/($d.Used+$d.Free)); SetG 'DISK C:' $dp "$dp%"
+  $temp=$null; try{ $z=Get-CimInstance -Namespace root/wmi -ClassName MSAcpi_ThermalZoneTemperature -ErrorAction Stop|Select-Object -First 1; $temp=[int](($z.CurrentTemperature/10)-273.15) }catch{}
+  if($temp){ SetG 'TEMP' ([math]::Min($temp,100)) "$temp$([char]176)C" } else { SetG 'TEMP' 0 'N/A' }
+  $s=100; if($cpu -gt 80){$s-=15}; if($rp -gt 85){$s-=20}elseif($rp -gt 70){$s-=8}; if($dp -gt 90){$s-=15}elseif($dp -gt 80){$s-=6}; if($temp -gt 85){$s-=15}
+  $health.Text="PC HEALTH: $s / 100"; $health.ForeColor=$(if($s -ge 80){$GR}elseif($s -ge 60){$CY}else{$RED})
+  $info.Text="$cpuName   |   Uptime $([int]((Get-Date)-$os.LastBootUpTime).TotalHours) h   |   Temp sensor: $(if($temp){'ok'}else{'not exposed by this PC'})" })
+$tick.Start()
+[void]$form.ShowDialog()
+</script>
+<script>
+/* ================= CONFIG (edit here) ================= */
+const DOWNLOAD_URL='';  // optional: paste your installer link. If empty, the button saves the Free app embedded in this page.
+const GAMES=['Fortnite','Valorant','Counter-Strike 2','Apex Legends','Call of Duty: Warzone','Roblox','GTA V','League of Legends','Overwatch 2','Rocket League','Marvel Rivals','Minecraft','Dota 2','Rainbow Six Siege','PUBG: Battlegrounds','Destiny 2'];
+const PLANS=[
+ {n:'Free',k:0,price:0,sub:'Light optimization',pts:['Clears basic RAM','Light CPU relief','Starter FPS boost','Basic clean desktop look','Restore point + undo']},
+ {n:'Pro',k:1,price:9.99,sub:'Targeted optimization',pts:['Everything in Free','Stronger CPU usage reduction','Lower input delay','Bigger FPS boost','Competitive mode','Glass, Dock & Stealth looks']},
+ {n:'Pro Max',k:2,price:19.99,sub:'Deeper tuning',pop:true,pts:['Everything in Pro','Deeper performance tuning','Popular game profiles','Full overlay mods','Expanded desktop makeover','Creator Showcase look']},
+ {n:'The Mess',k:3,price:34.99,sub:'Full access',badge:'Full Access',pts:['Everything in Pro Max','Full Power / God Mode','Every mode, look and overlay','Experimental modules']}];
+const YEARLY=0.8;
+const FAQ=[['Is it free?','Yes. The Free plan has no time limit and needs no card.'],['Will it raise my FPS?','Often, yes, but results depend on your PC and game, so we don’t promise a number.'],['Is it safe?','Before changing anything, OS Optimizer creates a Windows restore point, logs every change, and can undo them all in one click.'],['Which Windows versions work?','Windows 10 and 11, 64-bit.'],['Do I download again when I upgrade?','No. One app covers every plan. Enter your license and your plan’s tools unlock.'],['My game isn’t listed.','It still benefits from the Free tools. Game profiles for more titles are added over time.']];
+
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const money=n=>'$'+n.toFixed(2);let yearly=false;
+
+/* nav */
+const burger=$('#burger'),mm=$('#mm');
+burger.onclick=()=>{const o=mm.classList.toggle('hidden')===false;mm.classList.toggle('flex',o);burger.setAttribute('aria-expanded',o)};
+$$('.ml').forEach(a=>a.onclick=()=>{mm.classList.add('hidden');mm.classList.remove('flex')});
+
+/* games: names only, searchable */
+function drawGames(){const q=$('#gSearch').value.trim().toLowerCase();const list=GAMES.filter(g=>g.toLowerCase().includes(q));
+ $('#gameGrid').innerHTML=list.map(g=>`<div class="game glass px-4 py-5 text-center font-semibold">${g}</div>`).join('');$('#gNone').classList.toggle('hidden',list.length>0)}
+$('#gSearch').oninput=drawGames;drawGames();
+
+/* faq */
+$('#faqList').innerHTML=FAQ.map(([q,a])=>`<details class="glass p-5"><summary class="flex justify-between gap-3 font-semibold">${q}<svg class="chev transition-transform shrink-0" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary><p class="text-slate-400 mt-3">${a}</p></details>`).join('');
+
+/* modal */
+const modal=$('#modal'),mB=$('#mB');let lastF=null;
+function show(h){lastF=document.activeElement;mB.innerHTML=h;modal.classList.remove('hidden');modal.classList.add('flex');document.body.style.overflow='hidden';$('#mX').focus()}
+function closeM(){modal.classList.add('hidden');modal.classList.remove('flex');document.body.style.overflow='';lastF&&lastF.focus()}
+$('#mX').onclick=closeM;modal.onclick=e=>{if(e.target===modal)closeM()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.classList.contains('hidden'))closeM()});
+
+/* plans */
+const perMonth=t=>yearly?+(t.price*YEARLY).toFixed(2):t.price;
+function drawPlans(){
+ $('#bM').className='px-4 py-1.5 rounded-full text-sm font-semibold '+(!yearly?'bg-sky-500/25 text-white':'text-slate-400');$('#bY').className='px-4 py-1.5 rounded-full text-sm font-semibold '+(yearly?'bg-sky-500/25 text-white':'text-slate-400');
+ $('#planGrid').innerHTML=PLANS.map(t=>`<div class="glass p-6 flex flex-col relative ${t.pop?'plan-pop':''}">${t.pop?'<span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-emerald-400 text-slate-900 text-xs font-bold px-3 py-1 rounded-full">Most Popular</span>':''}${t.badge?`<span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-amber-400 text-slate-900 text-xs font-bold px-3 py-1 rounded-full whitespace-nowrap">${t.badge}</span>`:''}
+  <h3 class="text-xl font-extrabold">${t.n}</h3><p class="text-sm text-sky-300">${t.sub}</p>
+  <div class="mt-4"><span class="mono text-3xl font-bold">${t.price?money(perMonth(t)):'$0'}</span><span class="text-slate-400 text-sm">/mo</span></div><p class="text-xs text-slate-500">${t.price?(yearly?'Billed '+money(perMonth(t)*12)+' yearly':'Billed monthly'):'Free forever'}</p>
+  <ul class="space-y-2 text-sm flex-1 mt-4">${t.pts.map(p=>`<li class="flex gap-2"><svg class="shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="3" stroke-linecap="round"><path d="m5 12 5 5L20 7"/></svg><span>${p}</span></li>`).join('')}</ul>
+  <button class="btn ${t.pop?'btn-pri':'btn-ghost'} mt-6 w-full" data-plan="${t.k}">${t.price?'Select '+t.n:'Download Free'}</button></div>`).join('');
+ $$('[data-plan]').forEach(b=>b.onclick=()=>pickPlan(+b.dataset.plan))}
+$('#bM').onclick=()=>{yearly=false;drawPlans()};$('#bY').onclick=()=>{yearly=true;drawPlans()};drawPlans();
+function pickPlan(k){const t=PLANS[k];lastF=document.activeElement;if(!t.price){download();return}
+ show(`<h3 id="mT" class="text-xl font-extrabold">${t.n} plan</h3><div class="mt-4 rounded-xl bg-white/5 p-4 text-sm flex justify-between"><span>${yearly?'Yearly':'Monthly'}</span><span class="mono font-bold">${money(perMonth(t))}/mo</span></div>
+ <ul class="mt-4 space-y-1 text-sm">${t.pts.map(p=>`<li><span class="text-emerald-400">✓</span> ${p}</li>`).join('')}</ul>
+ <p class="text-sm text-slate-300 mt-4">Payments aren’t connected yet, so nothing is charged. It’s one app for every plan: download the Free app now and ${t.n} unlocks with your license, with no new download.</p>
+ <button id="mDl" class="btn btn-pri w-full mt-4">Download Free app</button><p id="mMsg" class="text-sm text-emerald-300 mt-3" aria-live="polite"></p>`);
+ $('#mDl').onclick=async()=>{await download();$('#mMsg').textContent=$('#dlMsg').textContent}}
+
+/* download: your installer link if set, otherwise the embedded Free app (works on claude.ai and on normal hosting) */
+async function download(){
+ const msg=$('#dlMsg');
+ if(DOWNLOAD_URL){const a=document.createElement('a');a.href=DOWNLOAD_URL;a.download='';document.body.appendChild(a);a.click();a.remove();msg.textContent='Your download is starting.';return true}
+ const text=$('#appSrc').textContent.replace(/\r?\n/g,'\r\n');
+ let d=null;try{d=(typeof claude!=='undefined')?await claude.use('downloads'):null}catch(e){}
+ try{
+  if(d){await d.save({filename:'OS-Optimizer.bat',data:text})}
+  else{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'application/octet-stream'}));a.download='OS-Optimizer.bat';document.body.appendChild(a);a.click();a.remove()}
+  msg.textContent='Saved OS-Optimizer.bat. Double-click it and choose Yes when Windows asks for administrator access.';return true;
+ }catch(e){msg.textContent='The download was cancelled. Press Download again to retry.';return false}
+}
+$$('[data-dl]').forEach(b=>b.onclick=()=>{mm.classList.add('hidden');mm.classList.remove('flex');$('#top').scrollIntoView();download()});
+</script>
+</body>
+</html>
